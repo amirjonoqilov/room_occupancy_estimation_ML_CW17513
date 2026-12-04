@@ -1,0 +1,9 @@
+# Requirements for the Streamlit app (this file is also what Streamlit Community Cloud installs).
+# Python 3.11 or 3.12 is recommended.
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+scikit-learn~=1.9.1   # the saved models in models/ were created with this version
+plotly>=5.20
+joblib>=1.3

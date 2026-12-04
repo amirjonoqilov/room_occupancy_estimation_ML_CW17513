@@ -1,0 +1,12 @@
+# Requirements for running the Jupyter notebook in notebooks/ (Python 3.11 or 3.12 recommended).
+# Install with:  pip install -r requirements-notebook.txt
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn~=1.9.1
+matplotlib>=3.8
+seaborn>=0.13
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.9
+nbconvert>=7.0

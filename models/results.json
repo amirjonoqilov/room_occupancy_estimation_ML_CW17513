@@ -1,0 +1,270 @@
+{
+  "sklearn_version": "1.9.1",
+  "final_model": "Logistic Regression",
+  "features": [
+    "S1_Temp",
+    "S2_Temp",
+    "S3_Temp",
+    "S4_Temp",
+    "S1_Light",
+    "S2_Light",
+    "S3_Light",
+    "S4_Light",
+    "S1_Sound",
+    "S2_Sound",
+    "S3_Sound",
+    "S4_Sound",
+    "S5_CO2",
+    "S5_CO2_Slope",
+    "S6_PIR",
+    "S7_PIR",
+    "Temp_mean",
+    "Temp_range",
+    "Light_mean",
+    "Light_max",
+    "Sound_mean",
+    "Sound_max",
+    "PIR_sum"
+  ],
+  "scaler": "MinMaxScaler",
+  "train_days": [
+    "2017/12/22",
+    "2017/12/24",
+    "2017/12/25",
+    "2017/12/26"
+  ],
+  "validation_days": [
+    "2017/12/23"
+  ],
+  "test_days": [
+    "2018/01/10",
+    "2018/01/11"
+  ],
+  "models": {
+    "Logistic Regression": {
+      "file": "logistic_regression.joblib",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "Accuracy": 0.9992803166606693,
+        "Balanced Acc": 0.999749624436655,
+        "Macro F1": 0.9990699140773653,
+        "MAE (people)": 0.0010795250089960418,
+        "QW Kappa": 0.998899055644081,
+        "Recall 0": 0.99899849774662,
+        "Recall 1": 1.0,
+        "Recall 2": 1.0,
+        "Recall 3": 1.0
+      },
+      "test": {
+        "Accuracy": 0.8772616136919316,
+        "Balanced Acc": 0.45664152356497084,
+        "Macro F1": 0.5031455285740477,
+        "MAE (people)": 0.3026894865525672,
+        "QW Kappa": 0.30778925981271366,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.2903225806451613,
+        "Recall 3": 0.07960199004975124
+      }
+    },
+    "KNN": {
+      "file": "knn.joblib",
+      "params": {
+        "n_neighbors": 3,
+        "weights": "uniform"
+      },
+      "validation": {
+        "Accuracy": 0.9974811083123426,
+        "Balanced Acc": 0.9965464929677982,
+        "Macro F1": 0.9955466175280722,
+        "MAE (people)": 0.0028787333573227778,
+        "QW Kappa": 0.9978009285636511,
+        "Recall 0": 0.9979969954932398,
+        "Recall 1": 0.9881889763779528,
+        "Recall 2": 1.0,
+        "Recall 3": 1.0
+      },
+      "test": {
+        "Accuracy": 0.8640586797066014,
+        "Balanced Acc": 0.3613353374001873,
+        "Macro F1": 0.3567783975566703,
+        "MAE (people)": 0.2948655256723716,
+        "QW Kappa": 0.47546604956167626,
+        "Recall 0": 0.9994288977727013,
+        "Recall 1": NaN,
+        "Recall 2": 0.0,
+        "Recall 3": 0.0845771144278607
+      }
+    },
+    "Decision Tree": {
+      "file": "decision_tree.joblib",
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "Accuracy": 0.9722921914357683,
+        "Balanced Acc": 0.9496260070796136,
+        "Macro F1": 0.9163998792557733,
+        "MAE (people)": 0.027707808564231738,
+        "QW Kappa": 0.984061308949072,
+        "Recall 0": 1.0,
+        "Recall 1": 0.9921259842519685,
+        "Recall 2": 0.8140703517587939,
+        "Recall 3": 0.9923076923076923
+      },
+      "test": {
+        "Accuracy": 0.8880195599022005,
+        "Balanced Acc": 0.5412721339538865,
+        "Macro F1": 0.5833429168448476,
+        "MAE (people)": 0.2919315403422983,
+        "QW Kappa": 0.2832273829852642,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.5591397849462365,
+        "Recall 3": 0.06467661691542288
+      }
+    },
+    "Naive Bayes": {
+      "file": "naive_bayes.joblib",
+      "params": {
+        "var_smoothing": 0.001
+      },
+      "validation": {
+        "Accuracy": 0.998920474991004,
+        "Balanced Acc": 0.997323594591733,
+        "Macro F1": 0.997363606607627,
+        "MAE (people)": 0.0010795250089960418,
+        "QW Kappa": 0.99933828895668,
+        "Recall 0": 0.99949924887331,
+        "Recall 1": 1.0,
+        "Recall 2": 0.9974874371859297,
+        "Recall 3": 0.9923076923076923
+      },
+      "test": {
+        "Accuracy": 0.8821515892420538,
+        "Balanced Acc": 0.4944096720697588,
+        "Macro F1": 0.5440703558264169,
+        "MAE (people)": 0.297799511002445,
+        "QW Kappa": 0.29814352766531127,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.40860215053763443,
+        "Recall 3": 0.07462686567164178
+      }
+    },
+    "SVM (RBF)": {
+      "file": "svm_rbf.joblib",
+      "params": {
+        "C": 1,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "validation": {
+        "Accuracy": 0.9992803166606693,
+        "Balanced Acc": 0.999749624436655,
+        "Macro F1": 0.9990699140773653,
+        "MAE (people)": 0.0010795250089960418,
+        "QW Kappa": 0.998899055644081,
+        "Recall 0": 0.99899849774662,
+        "Recall 1": 1.0,
+        "Recall 2": 1.0,
+        "Recall 3": 1.0
+      },
+      "test": {
+        "Accuracy": 0.8821515892420538,
+        "Balanced Acc": 0.4944096720697588,
+        "Macro F1": 0.5440703558264169,
+        "MAE (people)": 0.297799511002445,
+        "QW Kappa": 0.29814352766531127,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.40860215053763443,
+        "Recall 3": 0.07462686567164178
+      }
+    },
+    "Random Forest": {
+      "file": "random_forest.joblib",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "class_weight": null
+      },
+      "validation": {
+        "Accuracy": 0.9978409499820079,
+        "Balanced Acc": 0.9949362195593352,
+        "Macro F1": 0.992862049759474,
+        "MAE (people)": 0.0021590500179920835,
+        "QW Kappa": 0.9986812004066022,
+        "Recall 0": 1.0,
+        "Recall 1": 1.0,
+        "Recall 2": 0.9874371859296482,
+        "Recall 3": 0.9923076923076923
+      },
+      "test": {
+        "Accuracy": 0.8816625916870415,
+        "Balanced Acc": 0.4927512972770556,
+        "Macro F1": 0.5403164239492635,
+        "MAE (people)": 0.2982885085574572,
+        "QW Kappa": 0.2956901562405114,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.40860215053763443,
+        "Recall 3": 0.06965174129353234
+      }
+    },
+    "Gradient Boosting": {
+      "file": "gradient_boosting.joblib",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "min_samples_leaf": 20,
+        "class_weight": null
+      },
+      "validation": {
+        "Accuracy": 0.9974811083123426,
+        "Balanced Acc": 0.9943080788558176,
+        "Macro F1": 0.991614633302091,
+        "MAE (people)": 0.0025188916876574307,
+        "QW Kappa": 0.9984627397528957,
+        "Recall 0": 1.0,
+        "Recall 1": 1.0,
+        "Recall 2": 0.9849246231155779,
+        "Recall 3": 0.9923076923076923
+      },
+      "test": {
+        "Accuracy": 0.8953545232273838,
+        "Balanced Acc": 0.5950355748141015,
+        "Macro F1": 0.6251626310348833,
+        "MAE (people)": 0.28459657701711494,
+        "QW Kappa": 0.2717717229099935,
+        "Recall 0": 1.0,
+        "Recall 1": NaN,
+        "Recall 2": 0.7204301075268817,
+        "Recall 3": 0.06467661691542288
+      }
+    }
+  },
+  "ranking_validation": [
+    "Logistic Regression",
+    "SVM (RBF)",
+    "Naive Bayes",
+    "KNN",
+    "Random Forest",
+    "Gradient Boosting",
+    "Decision Tree"
+  ],
+  "ranking_test": [
+    "Gradient Boosting",
+    "Decision Tree",
+    "Naive Bayes",
+    "SVM (RBF)",
+    "Random Forest",
+    "Logistic Regression",
+    "KNN"
+  ]
+}
